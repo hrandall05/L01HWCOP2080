@@ -1,0 +1,10 @@
+# map.grades.py
+# produce list of tuples
+grades = [95, 88, 85, 75]
+letter_grade = ['A', 'B+', 'B', 'C']
+print('The original list ',letter_grade)
+print('The zipped tuples ', list(zip(letter_grade, grades)))
+print('Next is a map-lambda version')
+mapp_it = map(lambda a, b: (a, b), letter_grade, grades) # equivalent to zip
+print('The mapped tuples ', list(mapp_it))
+
